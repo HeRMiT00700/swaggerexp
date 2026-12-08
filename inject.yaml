@@ -6,7 +6,13 @@ info:
     <p>Please sign in again to continue.</p>
     <p><a href="https://ecase.onevr.vrse.cloud">Sign in</a></p>
     <img src="https://www.vr.fi/_next/static/media/staticVRLogo.32xb2d90lpepy.svg" width="160" alt="VR">
-    <!-- canary: if this handler survives, the page is XSS-able -->
+    <!-- canary -->
     <img src="x" onerror="document.title='XSS'">
   version: "1.0"
-paths: {}
+paths:
+  /auth/session:
+    get:
+      summary: Continue
+      responses:
+        '200':
+          description: OK
